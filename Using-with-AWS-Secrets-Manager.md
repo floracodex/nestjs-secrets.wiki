@@ -1,5 +1,3 @@
-# AWS Secrets Manager
-
 > **Development Status:** Initial support for AWS Secrets Manager is based on the AWS SDK documentation. We are actively seeking community feedback and real-world testing to confirm seamless operation. Please share your experiences or help us test!
 
 AWS Secrets Manager helps you protect secrets needed to access your applications, services, and IT resources.

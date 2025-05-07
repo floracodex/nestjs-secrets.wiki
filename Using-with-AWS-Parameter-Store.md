@@ -1,5 +1,3 @@
-# AWS Parameter Store
-
 AWS Systems Manager Parameter Store provides secure, hierarchical storage for configuration data and secrets management.
 
 ## Module Configuration

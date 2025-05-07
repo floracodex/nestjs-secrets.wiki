@@ -1,5 +1,3 @@
-# Azure Key Vault
-
 > **Development Status:** Initial support for Azure Key Vault is based on the Azure SDK documentation. We are actively seeking community feedback and real-world testing to confirm seamless operation. Please share your experiences or help us test!
 
 Azure Key Vault enables you to safeguard cryptographic keys and other secrets used by cloud apps and services.

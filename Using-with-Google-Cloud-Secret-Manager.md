@@ -1,5 +1,3 @@
-# Google Cloud Secret Manager
-
 Google Cloud Secret Manager allows you to store, manage, and access secrets as binary blobs or text strings.
 
 ## Module Configuration
