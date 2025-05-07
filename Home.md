@@ -24,7 +24,7 @@ For a quick overview of the library, please see the main project [README.md](htt
 
 ### Cloud Provider Integration
 * **[Cloud Provider Integration Guides](5.-Cloud-Provider-Integration-Guides)**
-    * [Using with AWS Parameter Store](Using-with-AWS-Parameter-Store)
+    * [Using with AWS Parameter Store](5.1.-Using-with-AWS-Parameter-Store)
     * [Using with AWS Secrets Manager](Using-with-AWS-Secrets-Manager)
     * [Using with Google Cloud Secret Manager](Using-with-Google-Cloud-Secret-Manager)
     * [Using with Azure Key Vault](Using-with-Azure-Key-Vault)
